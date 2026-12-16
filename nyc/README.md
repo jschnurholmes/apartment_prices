@@ -590,6 +590,9 @@ the backup repository. Nothing here spends RentCast calls.
 and local Git repositories; it makes no network calls outside this computer.
 It points Python's downloads at a closed local port, so each site build's CPI
 download from FRED fails at once and the test site is built without CPI data.
+The site is built only where a check needs it: the groups that start from one
+collected and published period share a single build of it, made once per run
+of the script, and runs whose checks don't look at the site skip the build.
 Give it group names to run only those groups:
 
 ```bash
@@ -598,7 +601,7 @@ nyc/tests/run_tests.sh analytics backup
 
 | Group | Covers | Time |
 |---|---|---|
-| `publish` | a normal run and rerun, publishing, the `CNAME` carry-over, build and push failures | 45 s |
+| `publish` | a build failure and its retry, a normal run and rerun, publishing, the backup remote down at the first backup, a push failure | 45 s |
 | `quota` | reset-day wait, pass priority under a tight quota, manual usage | 65 s |
 | `failures` | crash and resume, HTTP 403, GitHub unreachable before collecting | 35 s |
 | `restart` | restarting onto code pulled during a run | 20 s |
@@ -608,7 +611,7 @@ nyc/tests/run_tests.sh analytics backup
 | `refilter` | rewriting scrapes and rebuilding when the filter changes | 20 s |
 | `backup` | backup archives, retries and restore | 25 s |
 | `analytics` | the optional GoatCounter tag and Google Maps key | 20 s |
-| `market` | downloading, checking and building the optional Zillow and StreetEasy data | 90 s |
+| `market` | downloading, checking and building the optional Zillow and StreetEasy data; a new period that skips a pass by last period's estimate and carries the `CNAME` over | 90 s |
 
 The `NYC tests` GitHub Actions workflow runs the full suite on Python 3.11
 with the image's pinned packages after every push to `master`, except pushes

@@ -10,6 +10,12 @@ sys.path.insert(0, os.path.join(pi_repo, "nyc"))
 import collect
 import rentcast_quota
 
+if os.environ.get("NYC_TEST_SKIP_BUILD"):
+    def skip_build(repo, data_dir, git, label):
+        print("site build skipped by the test")
+        return "skipped by the test"
+    collect.build_and_publish = skip_build
+
 TOTALS = {("Active", "12.65"): 6557, ("Active", "7.05"): 333,
           ("Inactive", "12.65"): 3029, ("Inactive", "7.05"): 153}
 PASS_OFFSET = {("Active", "12.65"): 0, ("Active", "7.05"): 0.0012,
