@@ -18,7 +18,7 @@ if [ -f "$ROOT/site.env" ]; then
   set -- "$@" --env-file "$ROOT/site.env"
 fi
 exec /usr/bin/docker run --rm --name "nyc-rentmap-$CMD" \
-  --read-only --tmpfs /tmp \
+  --init --read-only --tmpfs /tmp \
   --cap-drop ALL --security-opt no-new-privileges \
   --env-file "$ROOT/secrets/rentcast.env" \
   -e NYC_RENTMAP_DATA_DIR="$ROOT/data" \
