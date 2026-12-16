@@ -68,6 +68,7 @@ check "published city.json names RentCast as the listings source" 'pages_file ci
 check "published pages are titled NYC" 'pages_file index.html | grep -q "<title>NYC Rent Map</title>" && pages_file trends.html | grep -q "<title>NYC Rent Trends</title>"'
 check "published pages otherwise match the originals byte for byte" 'pages_file index.html | sed "s/<title>NYC /<title>Boston /" | cmp -s - "$REPO/site/index.html" && pages_file trends.html | sed "s/<title>NYC /<title>Boston /" | cmp -s - "$REPO/site/trends.html"'
 check "ledger records the publish" 'grep -q "\"published\": \"[0-9a-f]\{40\}\"" "$W"/data/runs/2026-11-21.json'
+check "the build downloaded nothing from outside: no CPI from FRED" '! pages_file cpi.csv >/dev/null'
 add_cname
 before=$(git -C "$W/origin.git" rev-parse gh-pages)
 out=$(run normal 2026-11-25); echo "$out" | grep RESULT
