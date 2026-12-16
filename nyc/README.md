@@ -587,7 +587,9 @@ the backup repository. Nothing here spends RentCast calls.
 ## Tests
 
 `nyc/tests/run_tests.sh` runs the whole suite against fake RentCast responses
-and local Git repositories; it makes no network calls to RentCast or GitHub.
+and local Git repositories; it makes no network calls outside this computer.
+It points Python's downloads at a closed local port, so each site build's CPI
+download from FRED fails at once and the test site is built without CPI data.
 Give it group names to run only those groups:
 
 ```bash

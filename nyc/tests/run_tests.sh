@@ -1,5 +1,7 @@
 #!/bin/bash
 set -u
+# Python's urllib honours these, so any download from outside this computer fails at once.
+export http_proxy=http://127.0.0.1:9 https_proxy=http://127.0.0.1:9 no_proxy=127.0.0.1,localhost
 T=$(cd "$(dirname "$0")" && pwd)
 REPO=$(cd "$T/../.." && pwd)
 if [ -n "${PYTHON:-}" ]; then PY=$PYTHON
