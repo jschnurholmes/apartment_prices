@@ -28,8 +28,9 @@
       "period_start": "2026-12-21",
       "created": "2026-12-22T14:20:22.780460+00:00",
       "reserved": 18,
-      "spent": 0,
-      "status": "open"
+      "spent": 18,
+      "status": "closed",
+      "closed": "2026-12-22T14:21:46.932439+00:00"
     }
   ]
 }
