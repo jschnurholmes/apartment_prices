@@ -1,0 +1,208 @@
+{
+ "date": "2026-12-22",
+ "ts": 1797949222,
+ "params": {
+  "version": 3,
+  "K_MASS": 8,
+  "HALF_LIFE_DAYS": 120,
+  "WINDOW_DAYS": 365,
+  "SIGMA_LEVELS_M": [
+   100.0,
+   130.0,
+   169.0,
+   219.7,
+   285.6,
+   371.3,
+   482.7,
+   627.5,
+   815.7,
+   1060.4,
+   1378.6,
+   1792.2,
+   2329.8,
+   3028.8
+  ],
+  "BUILDING_ROUND": 4,
+  "BUILDING_POWER": 1.0,
+  "TRIM_SIGMAS": 4,
+  "OFFSET_PRIOR_W": 3,
+  "BACKFIT_ITERS": 4,
+  "MAP_PX": 2000,
+  "FIT_PX": 500,
+  "ID_LOOKBACK_DAYS": 180,
+  "LOCPRICE_LOOKBACK_DAYS": 120,
+  "ADDRESS_LOOKBACK_DAYS": 120,
+  "MIN_FULL_SCRAPE": 1000,
+  "BAD_SCRAPES": [
+   1384776122,
+   1385024431,
+   1387368122,
+   1390046522,
+   1437184922
+  ],
+  "VALUE_STEP": 0.0025,
+  "SUMMARY_WEIGHTING": "housing_units"
+ },
+ "n_listed": 6504,
+ "n_new": 5220,
+ "n_window": 13877,
+ "n_trimmed": 176,
+ "raw_json": false,
+ "bedroom_mult": {
+  "0": 0.6116,
+  "1": 0.7531,
+  "2": 1.0,
+  "3": 1.2716,
+  "4": 1.5789,
+  "5": 1.937,
+  "6": 2.2639
+ },
+ "period_offsets": {
+  "2026-11-22": -0.0103,
+  "2026-12-22": 0.0
+ },
+ "city_2br": 3066,
+ "places_2br": {
+  "Inwood": 3165,
+  "Washington Heights": 2784,
+  "Harlem": 4052,
+  "East Harlem": 3948,
+  "Upper West Side": 6276,
+  "Upper East Side": 7673,
+  "Midtown": 6835,
+  "Chelsea": 7398,
+  "Murray Hill": 5924,
+  "Greenwich Village": 8720,
+  "East Village": 5800,
+  "Lower East Side": 6208,
+  "Financial District": 6188,
+  "Greenpoint": 6276,
+  "Williamsburg": 6816,
+  "Bushwick": 3668,
+  "Bed-Stuy": 4654,
+  "Fort Greene": 6491,
+  "Brooklyn Heights": 7228,
+  "Park Slope": 5657,
+  "Prospect Heights": 5551,
+  "Crown Heights": 3619,
+  "Flatbush": 3358,
+  "Sunset Park": 2857,
+  "Bay Ridge": 2897,
+  "Bensonhurst": 2516,
+  "Sheepshead Bay": 3241,
+  "Brighton Beach": 2537,
+  "Astoria": 3720,
+  "Long Island City": 5804,
+  "Sunnyside": 3018,
+  "Jackson Heights": 2877,
+  "Elmhurst": 2946,
+  "Flushing": 3787,
+  "Forest Hills": 3661,
+  "Ridgewood": 3408,
+  "Jamaica": 3161,
+  "Mott Haven": 3277,
+  "Concourse": 3187,
+  "Fordham": 2536,
+  "Riverdale": 3571,
+  "St. George": 2759,
+  "Jersey City": 2830,
+  "Hoboken": 3926,
+  "Union City": 2494,
+  "North Bergen": 2744,
+  "West New York": 2818,
+  "Fort Lee": 3635,
+  "Cliffside Park": 2789,
+  "Secaucus": 2993,
+  "Weehawken": 4208,
+  "Carteret": 2302,
+  "Palisades Park": 2950,
+  "Edgewater": 3227,
+  "Fairview": 2763,
+  "Ridgefield Park": 2550,
+  "Guttenberg": 2635,
+  "Valley Stream": 3202,
+  "Floral Park": 3032
+ },
+ "new_stats": {
+  "0": {
+   "n": 672,
+   "p25": 3000,
+   "median": 3721,
+   "p75": 4396
+  },
+  "1": {
+   "n": 1967,
+   "p25": 2850,
+   "median": 4000,
+   "p75": 5321
+  },
+  "2": {
+   "n": 1615,
+   "p25": 3000,
+   "median": 4204,
+   "p75": 6450
+  },
+  "3": {
+   "n": 798,
+   "p25": 3200,
+   "median": 3800,
+   "p75": 6200
+  },
+  "4": {
+   "n": 140,
+   "p25": 3887,
+   "median": 5200,
+   "p75": 7918
+  },
+  "5": {
+   "n": 19,
+   "p25": 4850,
+   "median": 5600,
+   "p75": 7725
+  }
+ },
+ "all_stats": {
+  "0": {
+   "n": 861,
+   "p25": 3100,
+   "median": 3700,
+   "p75": 4350
+  },
+  "1": {
+   "n": 2440,
+   "p25": 2850,
+   "median": 4000,
+   "p75": 5296
+  },
+  "2": {
+   "n": 2021,
+   "p25": 3000,
+   "median": 4375,
+   "p75": 6495
+  },
+  "3": {
+   "n": 971,
+   "p25": 3200,
+   "median": 3900,
+   "p75": 6587
+  },
+  "4": {
+   "n": 175,
+   "p25": 3950,
+   "median": 5700,
+   "p75": 9047
+  },
+  "5": {
+   "n": 25,
+   "p25": 5000,
+   "median": 6000,
+   "p75": 9995
+  }
+ },
+ "encoding": {
+  "log_lo": 5.521460917862246,
+  "step": 0.0025,
+  "sigma0_m": 100,
+  "sigma_ratio": 1.3
+ }
+}
